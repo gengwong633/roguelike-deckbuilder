@@ -1,8 +1,8 @@
 # Ember Ledger
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-ff7a2f)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
-[![play](https://img.shields.io/badge/play-in%20your%20browser-2ec4b6)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
-[![built with](https://img.shields.io/badge/built%20with-vanilla%20JS%20%2B%20SVG-f5c542)](https://make.fun)
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/gengwong633/roguelike-deckbuilder/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/gengwong633/roguelike-deckbuilder/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 A roguelike deckbuilder about collecting debts in the afterlife. You are the
 underworld's debt collector, climbing a burning tower of contracts: fifteen
